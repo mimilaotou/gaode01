@@ -315,13 +315,10 @@ function del() {
 <!-- Add "scoped" attribute to limit CSS to this component only -->
 <style scoped>
 .hell_top_img{
-  margin-top: 15px; 
   width: 100%;
-  height: 20px;
-  display: flex;
-  color: #23334c;
-  align-items: center;
-  justify-content: center;
+  height: calc(20px + env(safe-area-inset-top, 0px));
+  padding-top: env(safe-area-inset-top, 0px);
+  box-sizing: border-box;
 }
 .zonghezi {
   width: 100%;
