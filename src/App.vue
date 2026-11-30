@@ -32,8 +32,8 @@ body {
   -moz-osx-font-smoothing: grayscale;
   text-align: center;
   color: #2c3e50;
-  min-height: 100vh;
-  min-height: 100dvh;
+  min-height: 120vh;
+  min-height: 120dvh;
   background-color: #0f1825;
   padding-top: calc(20px + env(safe-area-inset-top, 0px));
   box-sizing: border-box;

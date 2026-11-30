@@ -324,7 +324,7 @@ function del() {
   align-items: center;
   justify-content: center;
   position:fixed;
-  top:-15px;
+  top:0px;
   left:0;
   z-index: 999;
 }
