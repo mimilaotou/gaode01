@@ -323,10 +323,6 @@ function del() {
   background-color: #0f1825;
   align-items: center;
   justify-content: center;
-  position:fixed;
-  top:0px;
-  left:0;
-  z-index: 999;
 }
 .zonghezi {
   width: 100%;
