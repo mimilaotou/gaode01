@@ -319,6 +319,14 @@ function del() {
   height: calc(20px + env(safe-area-inset-top, 0px));
   padding-top: env(safe-area-inset-top, 0px);
   box-sizing: border-box;
+  display: flex;
+  background-color: #0f1825;
+  align-items: center;
+  justify-content: center;
+  position:fixed;
+  top:-15px;
+  left:0;
+  z-index: 999;
 }
 .zonghezi {
   width: 100%;
