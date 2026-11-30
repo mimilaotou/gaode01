@@ -1,7 +1,7 @@
 <template>
   <div class="hello">
     <div align="center" class="hell_top_img">
-      <img src="../assets/t11.png" style="width: 55px; height: 16px" />
+      <img src="../assets/t11.png" style="width: 55px; height: 16px"  v-show="showIcon"/>
     </div>
     <div class="hell_top">
       <img
@@ -196,6 +196,14 @@
           </van-radio-group>
         </template>
       </van-field>
+      <van-field name="radio" label="是否显示百度图标">
+        <template #input>
+          <van-radio-group v-model="showIcon" direction="horizontal">
+            <van-radio :name="true">是</van-radio>
+            <van-radio :name="false">否</van-radio>
+          </van-radio-group>
+        </template>
+      </van-field>
     </van-popup>
   </div>
 </template>
@@ -209,6 +217,7 @@ const showPicker = ref(false);
 const showPickertime = ref(false);
 const showrq = ref(false);
 const showNum = ref(false);
+const showIcon = ref(true);
 const isgls = ref(false); //是否显示公里数
 const Num01 = ref(9793);
 const Num02 = ref(370);
