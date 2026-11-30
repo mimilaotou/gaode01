@@ -1,6 +1,6 @@
 <template>
   <div class="hello">
-    <div align="center">
+    <div align="center" class="hell_top_img">
       <img src="../assets/t11.png" style="width: 55px; height: 16px" />
     </div>
     <div class="hell_top">
@@ -314,6 +314,15 @@ function del() {
 
 <!-- Add "scoped" attribute to limit CSS to this component only -->
 <style scoped>
+.hell_top_img{
+  margin-top: 15px; 
+  width: 100%;
+  height: 20px;
+  display: flex;
+  color: #23334c;
+  align-items: center;
+  justify-content: center;
+}
 .zonghezi {
   width: 100%;
   height: 75vh;
